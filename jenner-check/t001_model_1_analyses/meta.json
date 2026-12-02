@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_model_1_analyses",
+  "source_file": "Revised/Primary_Analyses/Primary_Analyses_Scripts/model_1_analyses.sas",
+  "source_blob_sha": "abde78dc44110402ac629216a1f2f8556d12f396",
+  "source_commit": "aee8e143242797254c4445cd92259dc1db8596e5",
+  "notes": "Runs the repo's script with its analysis unchanged; the libname path is redirected to the working directory and the private twins_alcohol7 dataset is replaced by a 40-pair mock built in autoexec.sas."
+}

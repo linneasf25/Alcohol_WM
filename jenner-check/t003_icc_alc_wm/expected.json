@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-02T09:15:00Z",
+  "_captured_run_id": "r_bc379be11c07487593ac26f1266c5453",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7",
+    "NOTE: PROC SQL ",
+    "NOTE: Table WORK.ICC created, with 2 rows and 2 columns."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
