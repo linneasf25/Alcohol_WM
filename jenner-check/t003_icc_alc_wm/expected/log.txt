@@ -1,0 +1,348 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          ods graphics off; /* skip diagnostic plot files */
+NOTE: ODS Graphics is OFF.
+4
+5          /* mock twin-pair data standing in for the private twins_alcohol7 dataset (40 pairs, 80 rows) */
+6          libname files2 ".";
+NOTE: Library FILES2 assigned path=..
+7          data files2.twins_alcohol7;
+8            length twpair 8 NumZygosity 8;
+9            do twpair = 1 to 40;
+10             NumZygosity = mod(twpair, 2);
+11             pairbase = mod(twpair*7, 11) / 2;
+12             pairwm = mod(twpair*5, 13) - 6;
+13             do member = 1 to 2;
+14               Freq = round(pairbase + (member=2)*mod(twpair*3+member, 3)*0.5 + mod(twpair+member*4, 5)/5, 0.1);
+15               pair_mean_Freq = pairbase + 0.25;
+16               pair_dev_Freq = Freq - pair_mean_Freq;
+17               Total_Drinks_7days = round(Freq*2 + mod(twpair*member, 4));
+18               days5drinks_last12 = mod(twpair*member*3, 17);
+19               daysdrunk_last12 = mod(twpair*member*5, 19);
+20               daysany_last12 = mod(twpair*member*7, 23) + 5;
+21               Latent_WM = pairwm/8 + (member=2)*0.1*mod(twpair,4) - 0.05*Freq;
+22               PicSeq_AgeAdj = 100 + pairwm*2 + mod(twpair*member,7) - Freq;
+23               IWRD = 30 + pairwm/2 + mod(twpair+member,5) - 0.3*Freq;
+24               IWRD_TOT = IWRD;
+25               ListSort_AgeAdj = 100 + pairwm + mod(twpair*member*2,9) - 0.5*Freq;
+26               WM_Task_0bk_Acc = 85 + pairwm/2 + mod(twpair*member,6) - 0.2*Freq;
+27               WM_Task_2bk_Acc = 70 + pairwm + mod(twpair*member*3,8) - 0.4*Freq;
+28               ListSort_AgeAdj_z_scores = (ListSort_AgeAdj-100)/10;
+29               IWRD_z_scores = (IWRD-30)/4;
+30               PicSeq_AgeAdj_z_scores = (PicSeq_AgeAdj-100)/10;
+31               WM_Task_0bk_Acc_z_scores = (WM_Task_0bk_Acc-85)/5;
+32               WM_Task_2bk_Acc_z_scores = (WM_Task_2bk_Acc-70)/8;
+33               Latent_WM_z_scores = Latent_WM*2;
+34               output;
+35             end;
+36           end;
+37           drop pairbase pairwm member;
+38         run;
+NOTE: DATA FILES2.TWINS_ALCOHOL7
+
+
+NOTE: The data set FILES2.TWINS_ALCOHOL7 has 80 observations and 22 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+39
+40         /* assign the folder where our SAS datasets are stored as a SAS library */
+41         libname files2 ".";
+NOTE: Library FILES2 assigned path=..
+42
+43         options nocenter;
+44
+45         ***********************************************
+46         *** General script to calculate ICC Values  ***
+47         ***********************************************;
+48
+49         %macro icc(out=,zyg=);
+50         title "ICC, &out, zygo=&zyg";
+51         ods output CovParms = covp_&zyg._&out;
+52         proc mixed data = files2.twins_alcohol7 noclprint;
+53            class twpair;
+54            model &out = ;
+55            random intercept /Subject=twpair;
+56            where NumZygosity = &zyg;
+57         run;
+58
+59
+60         proc sql;
+61           create table ICC as
+62           select Subject, Estimate/sum(Estimate) as icc_zyg&zyg._&out
+63           from covp_&zyg._&out
+64          ;
+65         select icc_zyg&zyg._&out from ICC where subject = "twpair"
+66           ;
+67         quit;
+68
+69         %mend icc;
+70
+71         ***********************************************
+72         *** Calculate Alcohol ICC Values  ***
+73         *** ZYG 0 is DZ twins, ZYG 1 is MZ twins ***
+74         ***********************************************;
+75
+76
+77         /* Frequency of Alcohol Use */
+78
+79         %icc(out=Freq, zyg=0);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_0_FREQ
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_0_FREQ'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+80         %icc(out=Freq, zyg=1);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_1_FREQ
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_1_FREQ'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+81
+82         /* Frequency of Alcohol Use */
+83
+84         %icc(out=Freq, zyg=0);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_0_FREQ
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_0_FREQ'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+85         %icc(out=Freq, zyg=1);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_1_FREQ
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_1_FREQ'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+86
+87         /* Total drinks over 7 days */
+88
+89         %icc(out=Total_Drinks_7days, zyg=0);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_0_TOTAL_DRINKS_7DAYS
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_0_TOTAL_DRINKS_7DAYS'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+90         %icc(out=Total_Drinks_7days, zyg=1);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_1_TOTAL_DRINKS_7DAYS
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_1_TOTAL_DRINKS_7DAYS'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+91
+92         /* Number of days with at least 5 drinks in the past year */
+93
+94         %icc(out=days5drinks_last12, zyg=0);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_0_DAYS5DRINKS_LAST12
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_0_DAYS5DRINKS_LAST12'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+95         %icc(out=days5drinks_last12, zyg=1);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_1_DAYS5DRINKS_LAST12
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_1_DAYS5DRINKS_LAST12'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+96
+97         /* Number of drunk days in the past year */
+98
+99         %icc(out=daysdrunk_last12, zyg=0);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_0_DAYSDRUNK_LAST12
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_0_DAYSDRUNK_LAST12'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+100        %icc(out=daysdrunk_last12, zyg=1);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_1_DAYSDRUNK_LAST12
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_1_DAYSDRUNK_LAST12'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+101
+102        /* Number of days with any drinks in the past year */
+103
+104        %icc(out=daysany_last12, zyg=0);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_0_DAYSANY_LAST12
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_0_DAYSANY_LAST12'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+105        %icc(out=daysany_last12, zyg=1);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_1_DAYSANY_LAST12
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_1_DAYSANY_LAST12'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+106
+107
+108        ***********************************************
+109        *** Calculate Working Memory ICC Values  ***
+110        *** ZYG 0 is DZ twins, ZYG 1 is MZ twins ***
+111        ***********************************************;
+112
+113        /* Latent WM Score */
+114
+115        %icc(out=Latent_WM, zyg=0);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_0_LATENT_WM
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_0_LATENT_WM'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+116        %icc(out=Latent_WM, zyg=1);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_1_LATENT_WM
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_1_LATENT_WM'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+117
+118        /* Picture Sequence */
+119
+120        %icc(out=PicSeq_AgeAdj, zyg=0);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_0_PICSEQ_AGEADJ
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_0_PICSEQ_AGEADJ'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+121        %icc(out=PicSeq_AgeAdj, zyg=1);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_1_PICSEQ_AGEADJ
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_1_PICSEQ_AGEADJ'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+122
+123        /* Penn Word Memory */
+124
+125        %icc(out=IWRD, zyg=0);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_0_IWRD
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_0_IWRD'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+126        %icc(out=IWRD, zyg=1);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_1_IWRD
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_1_IWRD'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+127
+128        /* List Sorting Task */
+129
+130        %icc(out=ListSort_AgeAdj, zyg=0);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_0_LISTSORT_AGEADJ
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_0_LISTSORT_AGEADJ'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+131        %icc(out=ListSort_AgeAdj, zyg=1);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_1_LISTSORT_AGEADJ
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_1_LISTSORT_AGEADJ'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+132
+133        /* 2-Back */
+134
+135        %icc(out=WM_Task_2bk_Acc, zyg=0);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_0_WM_TASK_2BK_ACC
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_0_WM_TASK_2BK_ACC'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+136        %icc(out=WM_Task_2bk_Acc, zyg=1);
+NOTE: ODS OUTPUT: COVPARMS -> WORK.COVP_1_WM_TASK_2BK_ACC
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: ODS OUTPUT: CovParms written to 'WORK.COVP_1_WM_TASK_2BK_ACC'.
+NOTE: PROC SQL 
+
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.ICC created, with 2 rows and 2 columns.
+NOTE: PROC SQL statement used.
+137
+138
+139        quit;

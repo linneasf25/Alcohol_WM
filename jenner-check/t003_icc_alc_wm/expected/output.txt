@@ -1,0 +1,1373 @@
+ICC, Freq, zygo=0                                                                09:11 Wednesday, December 2, 2026     1
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable                          Freq
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1     140.38489271            
+        1            1     135.05545983  0.00376880
+        2            1     134.78119574  0.00006416
+        3            1     134.77681656  0.00000002
+        4            1     134.77681491  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair      2.3074
+Residual               0.5800
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     134.7768
+AIC (Smaller is Better)   138.7768
+AICC (Smaller is Better)  139.1101
+BIC (Smaller is Better)   140.7683
+
+ICC, Freq, zygo=0                                                                09:11 Wednesday, December 2, 2026     2
+
+icc_zyg0_Freq
+-------------
+     0.799125
+
+ICC, Freq, zygo=1                                                                09:11 Wednesday, December 2, 2026     3
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable                          Freq
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1     141.47239739            
+        1            1     135.79706510  0.00411231
+        2            1     135.49523963  0.00007682
+        3            1     135.48996180  0.00000004
+        4            1     135.48995939  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair      2.4067
+Residual               0.5800
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     135.4900
+AIC (Smaller is Better)   139.4900
+AICC (Smaller is Better)  139.8233
+BIC (Smaller is Better)   141.4814
+
+ICC, Freq, zygo=1                                                                09:11 Wednesday, December 2, 2026     4
+
+icc_zyg1_Freq
+-------------
+     0.805806
+
+ICC, Freq, zygo=0                                                                09:11 Wednesday, December 2, 2026     5
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable                          Freq
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1     140.38489271            
+        1            1     135.05545983  0.00376880
+        2            1     134.78119574  0.00006416
+        3            1     134.77681656  0.00000002
+        4            1     134.77681491  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair      2.3074
+Residual               0.5800
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     134.7768
+AIC (Smaller is Better)   138.7768
+AICC (Smaller is Better)  139.1101
+BIC (Smaller is Better)   140.7683
+
+ICC, Freq, zygo=0                                                                09:11 Wednesday, December 2, 2026     6
+
+icc_zyg0_Freq
+-------------
+     0.799125
+
+ICC, Freq, zygo=1                                                                09:11 Wednesday, December 2, 2026     7
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable                          Freq
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1     141.47239739            
+        1            1     135.79706510  0.00411231
+        2            1     135.49523963  0.00007682
+        3            1     135.48996180  0.00000004
+        4            1     135.48995939  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair      2.4067
+Residual               0.5800
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     135.4900
+AIC (Smaller is Better)   139.4900
+AICC (Smaller is Better)  139.8233
+BIC (Smaller is Better)   141.4814
+
+ICC, Freq, zygo=1                                                                09:11 Wednesday, December 2, 2026     8
+
+icc_zyg1_Freq
+-------------
+     0.805806
+
+ICC, Total_Drinks_7days, zygo=0                                                  09:11 Wednesday, December 2, 2026     9
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable            Total_Drinks_7days
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1     191.85343842            
+        1            1     182.49360412  0.00633039
+        2            1     181.85230263  0.00023922
+        3            1     181.82992272  0.00000049
+        4            1     181.82987851  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair      9.8211
+Residual               1.6000
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     181.8299
+AIC (Smaller is Better)   185.8299
+AICC (Smaller is Better)  186.1632
+BIC (Smaller is Better)   187.8213
+
+ICC, Total_Drinks_7days, zygo=0                                                  09:11 Wednesday, December 2, 2026    10
+
+icc_zyg0_Total_Drinks_7days
+---------------------------
+                   0.859908
+
+ICC, Total_Drinks_7days, zygo=1                                                  09:11 Wednesday, December 2, 2026    11
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable            Total_Drinks_7days
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1     199.11849650            
+        1            1     195.76289197  0.00129242
+        2            1     195.62929742  0.00001076
+        3            1     195.62823885  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair      9.3947
+Residual               3.1000
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     195.6282
+AIC (Smaller is Better)   199.6282
+AICC (Smaller is Better)  199.9616
+BIC (Smaller is Better)   201.6197
+
+ICC, Total_Drinks_7days, zygo=1                                                  09:11 Wednesday, December 2, 2026    12
+
+icc_zyg1_Total_Drinks_7days
+---------------------------
+                   0.751896
+
+ICC, days5drinks_last12, zygo=0                                                  09:11 Wednesday, December 2, 2026    13
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable            days5drinks_last12
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1     232.21768762            
+        1            1     232.20730080  0.00000003
+        2            1     232.20729767  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair     12.5829
+Residual              11.7500
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     232.2073
+AIC (Smaller is Better)   236.2073
+AICC (Smaller is Better)  236.5406
+BIC (Smaller is Better)   238.1988
+
+ICC, days5drinks_last12, zygo=0                                                  09:11 Wednesday, December 2, 2026    14
+
+icc_zyg0_days5drinks_last12
+---------------------------
+                   0.517115
+
+ICC, days5drinks_last12, zygo=1                                                  09:11 Wednesday, December 2, 2026    15
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable            days5drinks_last12
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1     233.51513717            
+        1            1     233.50301477  0.00000004
+        2            1     233.50301052  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair     13.0553
+Residual              12.1250
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     233.5030
+AIC (Smaller is Better)   237.5030
+AICC (Smaller is Better)  237.8363
+BIC (Smaller is Better)   239.4945
+
+ICC, days5drinks_last12, zygo=1                                                  09:11 Wednesday, December 2, 2026    16
+
+icc_zyg1_days5drinks_last12
+---------------------------
+                   0.518472
+
+ICC, daysdrunk_last12, zygo=0                                                    09:11 Wednesday, December 2, 2026    17
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable              daysdrunk_last12
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1     243.01016335            
+        1            1     242.99559064  0.00000006
+        2            1     242.99558357  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair     14.9750
+Residual              16.2750
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     242.9956
+AIC (Smaller is Better)   246.9956
+AICC (Smaller is Better)  247.3289
+BIC (Smaller is Better)   248.9870
+
+ICC, daysdrunk_last12, zygo=0                                                    09:11 Wednesday, December 2, 2026    18
+
+icc_zyg0_daysdrunk_last12
+-------------------------
+                   0.4792
+
+ICC, daysdrunk_last12, zygo=1                                                    09:11 Wednesday, December 2, 2026    19
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable              daysdrunk_last12
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1     240.78194378            
+        1            1     240.78107469  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair     15.1750
+Residual              14.8750
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     240.7811
+AIC (Smaller is Better)   244.7811
+AICC (Smaller is Better)  245.1144
+BIC (Smaller is Better)   246.7725
+
+ICC, daysdrunk_last12, zygo=1                                                    09:11 Wednesday, December 2, 2026    20
+
+icc_zyg1_daysdrunk_last12
+-------------------------
+                 0.504992
+
+ICC, daysany_last12, zygo=0                                                      09:11 Wednesday, December 2, 2026    21
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable                daysany_last12
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1     255.88722355            
+        1            1     255.87225634  0.00000006
+        2            1     255.87224887  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair     20.8171
+Residual              22.6500
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     255.8722
+AIC (Smaller is Better)   259.8722
+AICC (Smaller is Better)  260.2056
+BIC (Smaller is Better)   261.8637
+
+ICC, daysany_last12, zygo=0                                                      09:11 Wednesday, December 2, 2026    22
+
+icc_zyg0_daysany_last12
+-----------------------
+               0.478916
+
+ICC, daysany_last12, zygo=1                                                      09:11 Wednesday, December 2, 2026    23
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable                daysany_last12
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1     255.90988787            
+        1            1     255.85734470  0.00000058
+        2            1     255.85727038  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair     24.3908
+Residual              20.9500
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     255.8573
+AIC (Smaller is Better)   259.8573
+AICC (Smaller is Better)  260.1906
+BIC (Smaller is Better)   261.8487
+
+ICC, daysany_last12, zygo=1                                                      09:11 Wednesday, December 2, 2026    24
+
+icc_zyg1_daysany_last12
+-----------------------
+               0.537944
+
+ICC, Latent_WM, zygo=0                                                           09:11 Wednesday, December 2, 2026    25
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable                     Latent_WM
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1      32.45208001            
+        1            1       2.96969203  2.79787400
+        2            1      -2.05078574  0.73122860
+        3            1      -2.89959649  0.02936126
+        4            1      -2.94395985  0.00012916
+        5            1      -2.94415056  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair      0.2073
+Residual               0.0064
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood      -2.9442
+AIC (Smaller is Better)     1.0558
+AICC (Smaller is Better)    1.3892
+BIC (Smaller is Better)     3.0473
+
+ICC, Latent_WM, zygo=0                                                           09:11 Wednesday, December 2, 2026    26
+
+icc_zyg0_Latent_WM
+------------------
+          0.969822
+
+ICC, Latent_WM, zygo=1                                                           09:11 Wednesday, December 2, 2026    27
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable                     Latent_WM
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1      40.87253954            
+        1            1      21.22092657  0.17231884
+        2            1      19.08928463  0.01932113
+        3            1      18.89061291  0.00032355
+        4            1      18.88752034  0.00000011
+        5            1      18.88751933  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair      0.2397
+Residual               0.0165
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood      18.8875
+AIC (Smaller is Better)    22.8875
+AICC (Smaller is Better)   23.2209
+BIC (Smaller is Better)    24.8790
+
+ICC, Latent_WM, zygo=1                                                           09:11 Wednesday, December 2, 2026    28
+
+icc_zyg1_Latent_WM
+------------------
+          0.935774
+
+ICC, PicSeq_AgeAdj, zygo=0                                                       09:11 Wednesday, December 2, 2026    29
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable                 PicSeq_AgeAdj
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1     247.63318654            
+        1            1     224.97873057  0.02111042
+        2            1     222.17845440  0.00262094
+        3            1     221.86016917  0.00006609
+        4            1     221.85270341  0.00000005
+        5            1     221.85269758  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair     49.3811
+Residual               2.6800
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     221.8527
+AIC (Smaller is Better)   225.8527
+AICC (Smaller is Better)  226.1860
+BIC (Smaller is Better)   227.8442
+
+ICC, PicSeq_AgeAdj, zygo=0                                                       09:11 Wednesday, December 2, 2026    30
+
+icc_zyg0_PicSeq_AgeAdj
+----------------------
+              0.948522
+
+ICC, PicSeq_AgeAdj, zygo=1                                                       09:11 Wednesday, December 2, 2026    31
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable                 PicSeq_AgeAdj
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1     257.18337943            
+        1            1     230.55850372  0.02861849
+        2            1     226.61198835  0.00450018
+        3            1     226.04329633  0.00018569
+        4            1     226.02167122  0.00000042
+        5            1     226.02162397  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair     64.8675
+Residual               2.5650
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     226.0216
+AIC (Smaller is Better)   230.0216
+AICC (Smaller is Better)  230.3550
+BIC (Smaller is Better)   232.0131
+
+ICC, PicSeq_AgeAdj, zygo=1                                                       09:11 Wednesday, December 2, 2026    32
+
+icc_zyg1_PicSeq_AgeAdj
+----------------------
+              0.961962
+
+ICC, IWRD, zygo=0                                                                09:11 Wednesday, December 2, 2026    33
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable                          IWRD
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1     174.12624995            
+        1            1     172.67717615  0.00037794
+        2            1     172.64361662  0.00000075
+        3            1     172.64355179  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair      4.2035
+Residual               1.9922
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     172.6436
+AIC (Smaller is Better)   176.6436
+AICC (Smaller is Better)  176.9769
+BIC (Smaller is Better)   178.6350
+
+ICC, IWRD, zygo=0                                                                09:11 Wednesday, December 2, 2026    34
+
+icc_zyg0_IWRD
+-------------
+     0.678452
+
+ICC, IWRD, zygo=1                                                                09:11 Wednesday, December 2, 2026    35
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable                          IWRD
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1     176.23047305            
+        1            1     174.31680239  0.00059357
+        2            1     174.26320351  0.00000193
+        3            1     174.26303521  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair      4.6661
+Residual               1.9922
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     174.2630
+AIC (Smaller is Better)   178.2630
+AICC (Smaller is Better)  178.5964
+BIC (Smaller is Better)   180.2545
+
+ICC, IWRD, zygo=1                                                                09:11 Wednesday, December 2, 2026    36
+
+icc_zyg1_IWRD
+-------------
+     0.700793
+
+ICC, ListSort_AgeAdj, zygo=0                                                     09:11 Wednesday, December 2, 2026    37
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable               ListSort_AgeAdj
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1     210.53522249            
+        1            1     205.48390336  0.00228799
+        2            1     205.23121799  0.00003593
+        3            1     205.22748710  0.00000001
+        4            1     205.22748591  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair     13.7733
+Residual               3.5850
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     205.2275
+AIC (Smaller is Better)   209.2275
+AICC (Smaller is Better)  209.5608
+BIC (Smaller is Better)   211.2190
+
+ICC, ListSort_AgeAdj, zygo=0                                                     09:11 Wednesday, December 2, 2026    38
+
+icc_zyg0_ListSort_AgeAdj
+------------------------
+                 0.79347
+
+ICC, ListSort_AgeAdj, zygo=1                                                     09:11 Wednesday, December 2, 2026    39
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable               ListSort_AgeAdj
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1     211.32111541            
+        1            1     205.51042606  0.00281307
+        2            1     205.19760245  0.00005436
+        3            1     205.19194419  0.00000003
+        4            1     205.19194142  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair     14.5068
+Residual               3.4400
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     205.1919
+AIC (Smaller is Better)   209.1919
+AICC (Smaller is Better)  209.5253
+BIC (Smaller is Better)   211.1834
+
+ICC, ListSort_AgeAdj, zygo=1                                                     09:11 Wednesday, December 2, 2026    40
+
+icc_zyg1_ListSort_AgeAdj
+------------------------
+                0.808322
+
+ICC, WM_Task_2bk_Acc, zygo=0                                                     09:11 Wednesday, December 2, 2026    41
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable               WM_Task_2bk_Acc
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1     218.26297095            
+        1            1     210.32514300  0.00432719
+        2            1     209.82458570  0.00013036
+        3            1     209.81059482  0.00000016
+        4            1     209.81057755  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair     18.6165
+Residual               3.4928
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     209.8106
+AIC (Smaller is Better)   213.8106
+AICC (Smaller is Better)  214.1439
+BIC (Smaller is Better)   215.8020
+
+ICC, WM_Task_2bk_Acc, zygo=0                                                     09:11 Wednesday, December 2, 2026    42
+
+icc_zyg0_WM_Task_2bk_Acc
+------------------------
+                0.842022
+
+ICC, WM_Task_2bk_Acc, zygo=1                                                     09:11 Wednesday, December 2, 2026    43
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable               WM_Task_2bk_Acc
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                           REML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     1
+Columns in Z per Subject         1
+Subjects                        20
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            40
+Number of Observations Used            40
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations  -2 Res Log Like   Criterion
+---------  -----------  ---------------  ----------
+        0            1     211.41980319            
+        1            1     201.79482502  0.00596178
+        2            1     201.12590601  0.00023390
+        3            1     201.10167745  0.00000051
+        4            1     201.10162567  0.00000000
+
+Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  twpair     16.3230
+Residual               2.5928
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     201.1016
+AIC (Smaller is Better)   205.1016
+AICC (Smaller is Better)  205.4350
+BIC (Smaller is Better)   207.0931
+
+ICC, WM_Task_2bk_Acc, zygo=1                                                     09:11 Wednesday, December 2, 2026    44
+
+icc_zyg1_WM_Task_2bk_Acc
+------------------------
+                0.862929

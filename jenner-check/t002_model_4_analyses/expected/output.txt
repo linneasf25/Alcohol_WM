@@ -1,0 +1,1034 @@
+Model 4 association of alcohol score with PicSeq_AgeAdj                          09:11 Wednesday, December 2, 2026     1
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable                 PicSeq_AgeAdj
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                             ML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            3
+Columns in X                     7
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+                Iteration History                
+
+Iteration  Evaluations    -2 Log Like   Criterion
+---------  -----------  -------------  ----------
+        0            1  1740.58395279            
+        1            1  1073.61277099  0.46135468
+        2            1   751.30618005  0.34229169
+        3            1   583.98995872  0.22200286
+        4            1   500.27054550  0.11858573
+        5            1   462.49676499  0.04890571
+        6            1   448.46063496  0.01350953
+        7            1   444.87816174  0.00172270
+        8            1   444.45998956  0.00004115
+        9            1   444.45068952  0.00000003
+       10            1   444.45068333  0.00000000
+
+Convergence criteria met.
+
+
+                         Covariance Parameter Estimates                         
+
+Cov Parm   Subject   Group          Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  -------------  --------  --------------  --------  --------
+Intercept  twpair                    53.9526         12.2998      4.39    <.0001
+Residual             NumZygosity 0    2.0953          0.6610      3.17    0.0008
+Residual             NumZygosity 1    2.0762          0.6580      3.16    0.0008
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood         444.4507
+AIC (Smaller is Better)   460.4507
+AICC (Smaller is Better)  462.4789
+BIC (Smaller is Better)   473.9617
+
+                                            Solution for Fixed Effects                                            
+
+Effect                     NumZygosity  Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+-------------------------  -----------  --------  --------------  --------  --------  --------  --------  --------
+Intercept                               100.9308          2.7417      37.0     36.81    <.0001   95.3756  106.4859
+pair_dev_Freq                            -0.9126          0.4225      38.0     -2.16    0.0372   -1.7679   -0.0572
+pair_mean_Freq                           -0.5174          0.7534      38.0     -0.69    0.4964   -2.0426    1.0078
+NumZygosity                0              1.2657          2.3779      38.0      0.53    0.5976   -3.5481    6.0795
+NumZygosity                1                   0               .         .         .         .         .         .
+pair_dev_Freq*NumZygosity  0             -0.0839          0.5989      38.0     -0.14    0.8894   -1.2963    1.1285
+pair_dev_Freq*NumZygosity  1                   0               .         .         .         .         .         .
+
+                  Type 3 Tests of Fixed Effects                  
+
+Effect                       Num DF    Den DF   F Value    Pr > F
+-------------------------  --------  --------  --------  --------
+pair_dev_Freq                     1      38.0     10.16    0.0029
+pair_mean_Freq                    1      38.0      0.47    0.4964
+NumZygosity                       1      38.0      0.28    0.5976
+pair_dev_Freq*NumZygosity         1      38.0      0.02    0.8894
+
+Model 4 association of alcohol score with IWRD_TOT                               09:11 Wednesday, December 2, 2026     2
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable                      IWRD_TOT
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                             ML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            3
+Columns in X                     7
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  402.25012974            
+        1            1  363.76048631  0.06179872
+        2            1  349.85368352  0.01631973
+        3            1  346.50726803  0.00180825
+        4            1  346.16839668  0.00003548
+        5            1  346.16215631  0.00000002
+        6            1  346.16215223  0.00000000
+
+Convergence criteria met.
+
+
+                         Covariance Parameter Estimates                         
+
+Cov Parm   Subject   Group          Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  -------------  --------  --------------  --------  --------
+Intercept  twpair                     3.9502          1.1316      3.49    0.0002
+Residual             NumZygosity 0    1.9747          0.6156      3.21    0.0007
+Residual             NumZygosity 1    2.0007          0.6320      3.17    0.0008
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood         346.1622
+AIC (Smaller is Better)   362.1622
+AICC (Smaller is Better)  364.1903
+BIC (Smaller is Better)   375.6732
+
+                                            Solution for Fixed Effects                                            
+
+Effect                     NumZygosity  Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+-------------------------  -----------  --------  --------------  --------  --------  --------  --------  --------
+Intercept                                31.6653          0.8605      37.0     36.80    <.0001   29.9219   33.4088
+pair_dev_Freq                            -0.1899          0.4096      38.0     -0.46    0.6456   -1.0191    0.6394
+pair_mean_Freq                           -0.2520          0.2259      38.0     -1.12    0.2718   -0.7094    0.2054
+NumZygosity                0              0.2609          0.7974      38.0      0.33    0.7453   -1.3533    1.8751
+NumZygosity                1                   0               .         .         .         .         .         .
+pair_dev_Freq*NumZygosity  0             -0.0497          0.5775      38.0     -0.09    0.9319   -1.2188    1.1194
+pair_dev_Freq*NumZygosity  1                   0               .         .         .         .         .         .
+
+                  Type 3 Tests of Fixed Effects                  
+
+Effect                       Num DF    Den DF   F Value    Pr > F
+-------------------------  --------  --------  --------  --------
+pair_dev_Freq                     1      38.0      0.55    0.4617
+pair_mean_Freq                    1      38.0      1.24    0.2718
+NumZygosity                       1      38.0      0.11    0.7453
+pair_dev_Freq*NumZygosity         1      38.0      0.01    0.9319
+
+Model 4 association of alcohol score with ListSort_AgeAdj                        09:11 Wednesday, December 2, 2026     3
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable               ListSort_AgeAdj
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                             ML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            3
+Columns in X                     7
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  710.95399499            
+        1            1  544.66840620  0.22892192
+        2            1  464.06515408  0.12441005
+        3            1  427.29498301  0.05125292
+        4            1  413.75415859  0.01329633
+        5            1  410.53599208  0.00142074
+        6            1  410.22132991  0.00002595
+        7            1  410.21592612  0.00000002
+        8            1  410.21592300  0.00000000
+
+Convergence criteria met.
+
+
+                         Covariance Parameter Estimates                         
+
+Cov Parm   Subject   Group          Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  -------------  --------  --------------  --------  --------
+Intercept  twpair                    12.7559          3.2528      3.92    <.0001
+Residual             NumZygosity 0    3.4067          1.0681      3.19    0.0007
+Residual             NumZygosity 1    3.3427          1.0596      3.15    0.0008
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood         410.2159
+AIC (Smaller is Better)   426.2159
+AICC (Smaller is Better)  428.2441
+BIC (Smaller is Better)   439.7270
+
+                                            Solution for Fixed Effects                                            
+
+Effect                     NumZygosity  Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+-------------------------  -----------  --------  --------------  --------  --------  --------  --------  --------
+Intercept                               103.7644          1.4400      37.0     72.06    <.0001  100.8467  106.6821
+pair_dev_Freq                            -0.3891          0.5326      38.0     -0.73    0.4695   -1.4673    0.6890
+pair_mean_Freq                           -0.5388          0.3861      38.0     -1.40    0.1710   -1.3205    0.2429
+NumZygosity                0              0.8313          1.2990      38.0      0.64    0.5261   -1.7984    3.4610
+NumZygosity                1                   0               .         .         .         .         .         .
+pair_dev_Freq*NumZygosity  0             -0.1295          0.7568      38.0     -0.17    0.8650   -1.6615    1.4025
+pair_dev_Freq*NumZygosity  1                   0               .         .         .         .         .         .
+
+                  Type 3 Tests of Fixed Effects                  
+
+Effect                       Num DF    Den DF   F Value    Pr > F
+-------------------------  --------  --------  --------  --------
+pair_dev_Freq                     1      38.0      1.44    0.2377
+pair_mean_Freq                    1      38.0      1.95    0.1710
+NumZygosity                       1      38.0      0.41    0.5261
+pair_dev_Freq*NumZygosity         1      38.0      0.03    0.8650
+
+Model 4 association of alcohol score with WM_Task_0bk_Acc                        09:11 Wednesday, December 2, 2026     4
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable               WM_Task_0bk_Acc
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                             ML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            3
+Columns in X                     7
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  390.89033996            
+        1            1  352.54276363  0.05828897
+        2            1  339.88669423  0.01437853
+        3            1  337.04538589  0.00137082
+        4            1  336.79832863  0.00001834
+        5            1  336.79520838  0.00000000
+
+Convergence criteria met.
+
+
+                         Covariance Parameter Estimates                         
+
+Cov Parm   Subject   Group          Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  -------------  --------  --------------  --------  --------
+Intercept  twpair                     4.5105          1.1966      3.77    <.0001
+Residual             NumZygosity 0    1.3574          0.4151      3.27    0.0005
+Residual             NumZygosity 1    1.6141          0.5290      3.05    0.0011
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood         336.7952
+AIC (Smaller is Better)   352.7952
+AICC (Smaller is Better)  354.8234
+BIC (Smaller is Better)   366.3062
+
+                                            Solution for Fixed Effects                                            
+
+Effect                     NumZygosity  Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+-------------------------  -----------  --------  --------------  --------  --------  --------  --------  --------
+Intercept                                87.7920          0.8786      37.0     99.92    <.0001   86.0118   89.5722
+pair_dev_Freq                            -0.9036          0.3692      38.0     -2.45    0.0191   -1.6509   -0.1562
+pair_mean_Freq                           -0.2208          0.2329      38.0     -0.95    0.3493   -0.6923    0.2508
+NumZygosity                0             -0.5320          0.7949      38.0     -0.67    0.5074   -2.1413    1.0772
+NumZygosity                1                   0               .         .         .         .         .         .
+pair_dev_Freq*NumZygosity  0              0.7007          0.5013      38.0      1.40    0.1702   -0.3140    1.7155
+pair_dev_Freq*NumZygosity  1                   0               .         .         .         .         .         .
+
+                  Type 3 Tests of Fixed Effects                  
+
+Effect                       Num DF    Den DF   F Value    Pr > F
+-------------------------  --------  --------  --------  --------
+pair_dev_Freq                     1      38.0      4.87    0.0334
+pair_mean_Freq                    1      38.0      0.90    0.3493
+NumZygosity                       1      38.0      0.45    0.5074
+pair_dev_Freq*NumZygosity         1      38.0      1.95    0.1702
+
+Model 4 association of alcohol score with WM_Task_2bk_Acc                        09:11 Wednesday, December 2, 2026     5
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable               WM_Task_2bk_Acc
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                             ML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            3
+Columns in X                     7
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  773.61567923            
+        1            1  571.84866616  0.25844537
+        2            1  476.05031489  0.14853543
+        3            1  430.81548893  0.06603012
+        4            1  413.07748315  0.01949057
+        5            1  408.29751369  0.00266201
+        6            1  407.70102805  0.00007684
+        7            1  407.68499948  0.00000011
+        8            1  407.68497652  0.00000000
+
+Convergence criteria met.
+
+
+                         Covariance Parameter Estimates                         
+
+Cov Parm   Subject   Group          Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  -------------  --------  --------------  --------  --------
+Intercept  twpair                    16.7820          4.0471      4.15    <.0001
+Residual             NumZygosity 0    2.5812          0.8191      3.15    0.0008
+Residual             NumZygosity 1    2.4892          0.7828      3.18    0.0007
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood         407.6850
+AIC (Smaller is Better)   423.6850
+AICC (Smaller is Better)  425.7131
+BIC (Smaller is Better)   437.1960
+
+                                            Solution for Fixed Effects                                            
+
+Effect                     NumZygosity  Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+-------------------------  -----------  --------  --------------  --------  --------  --------  --------  --------
+Intercept                                72.5713          1.5909      37.0     45.62    <.0001   69.3477   75.7948
+pair_dev_Freq                            -0.3693          0.4610      38.0     -0.80    0.4281   -1.3027    0.5640
+pair_mean_Freq                            0.0031          0.4316      38.0      0.01    0.9944   -0.8707    0.8769
+NumZygosity                0             -0.4392          1.4104      38.0     -0.31    0.7572   -3.2944    2.4159
+NumZygosity                1                   0               .         .         .         .         .         .
+pair_dev_Freq*NumZygosity  0             -0.8931          0.6580      38.0     -1.36    0.1827   -2.2251    0.4389
+pair_dev_Freq*NumZygosity  1                   0               .         .         .         .         .         .
+
+                  Type 3 Tests of Fixed Effects                  
+
+Effect                       Num DF    Den DF   F Value    Pr > F
+-------------------------  --------  --------  --------  --------
+pair_dev_Freq                     1      38.0      6.15    0.0177
+pair_mean_Freq                    1      38.0      0.00    0.9944
+NumZygosity                       1      38.0      0.10    0.7572
+pair_dev_Freq*NumZygosity         1      38.0      1.84    0.1827
+
+Model 4 association of alcohol score with ListSort_AgeAdj_z_scores               09:11 Wednesday, December 2, 2026     6
+
+The Mixed Procedure
+                 Model Information                 
+
+Data Set                      FILES2.TWINS_ALCOHOL7
+Dependent Variable         ListSort_AgeAdj_z_scores
+Covariance Structure            Variance Components
+Subject Effect                               twpair
+Estimation Method                                ML
+Residual Variance Method                    Profile
+Fixed Effects SE Method                 Model-Based
+Degrees of Freedom Method               Containment
+
+            Dimensions            
+
+Covariance Parameters            3
+Columns in X                     7
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  196.17445024            
+        1            1  145.48010232  0.75673207
+        2            1  106.91199901  0.81966863
+        3            1   76.45252137  0.57275048
+        4            1   59.75439114  0.83784163
+        5            1   49.59585071  0.23103495
+        6            1   44.15732350  0.07823271
+        7            1   42.10209030  0.01231834
+        8            1   41.81313678  0.00050211
+        9            1   41.80233050  0.00000107
+       10            1   41.80230812  0.00000000
+
+Convergence criteria met.
+
+
+                         Covariance Parameter Estimates                         
+
+Cov Parm   Subject   Group          Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  -------------  --------  --------------  --------  --------
+Intercept  twpair                     0.1276          0.0325      3.92    <.0001
+Residual             NumZygosity 0    0.0341          0.0107      3.19    0.0007
+Residual             NumZygosity 1    0.0334          0.0106      3.15    0.0008
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood          41.8023
+AIC (Smaller is Better)    57.8023
+AICC (Smaller is Better)   59.8305
+BIC (Smaller is Better)    71.3133
+
+                                            Solution for Fixed Effects                                            
+
+Effect                     NumZygosity  Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+-------------------------  -----------  --------  --------------  --------  --------  --------  --------  --------
+Intercept                                 0.3764          0.1440      37.0      2.61    0.0129    0.0847    0.6682
+pair_dev_Freq                            -0.0389          0.0533      38.0     -0.73    0.4695   -0.1467    0.0689
+pair_mean_Freq                           -0.0539          0.0386      38.0     -1.40    0.1710   -0.1320    0.0243
+NumZygosity                0              0.0831          0.1299      38.0      0.64    0.5261   -0.1798    0.3461
+NumZygosity                1                   0               .         .         .         .         .         .
+pair_dev_Freq*NumZygosity  0             -0.0130          0.0757      38.0     -0.17    0.8650   -0.1661    0.1402
+pair_dev_Freq*NumZygosity  1                   0               .         .         .         .         .         .
+
+                  Type 3 Tests of Fixed Effects                  
+
+Effect                       Num DF    Den DF   F Value    Pr > F
+-------------------------  --------  --------  --------  --------
+pair_dev_Freq                     1      38.0      1.44    0.2377
+pair_mean_Freq                    1      38.0      1.95    0.1710
+NumZygosity                       1      38.0      0.41    0.5261
+pair_dev_Freq*NumZygosity         1      38.0      0.03    0.8650
+
+Model 4 association of alcohol score with IWRD_z_scores                          09:11 Wednesday, December 2, 2026     7
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable                 IWRD_z_scores
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                             ML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            3
+Columns in X                     7
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  204.17937391            
+        1            1  155.93820443  0.49180936
+        2            1  130.27582846  0.26301462
+        3            3  124.93961043  0.00833392
+        4            1  124.36935207  0.00022509
+        5            1  124.35506913  0.00000024
+        6            1  124.35505445  0.00000000
+
+Convergence criteria met.
+
+
+                         Covariance Parameter Estimates                         
+
+Cov Parm   Subject   Group          Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  -------------  --------  --------------  --------  --------
+Intercept  twpair                     0.2469          0.0707      3.49    0.0002
+Residual             NumZygosity 0    0.1234          0.0385      3.21    0.0007
+Residual             NumZygosity 1    0.1250          0.0395      3.17    0.0008
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood         124.3551
+AIC (Smaller is Better)   140.3551
+AICC (Smaller is Better)  142.3832
+BIC (Smaller is Better)   153.8661
+
+                                            Solution for Fixed Effects                                            
+
+Effect                     NumZygosity  Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+-------------------------  -----------  --------  --------------  --------  --------  --------  --------  --------
+Intercept                                 0.4163          0.2151      37.0      1.94    0.0606   -0.0195    0.8522
+pair_dev_Freq                            -0.0475          0.1024      38.0     -0.46    0.6456   -0.2548    0.1598
+pair_mean_Freq                           -0.0630          0.0565      38.0     -1.12    0.2718   -0.1773    0.0514
+NumZygosity                0              0.0652          0.1993      38.0      0.33    0.7453   -0.3383    0.4688
+NumZygosity                1                   0               .         .         .         .         .         .
+pair_dev_Freq*NumZygosity  0             -0.0124          0.1444      38.0     -0.09    0.9319   -0.3047    0.2799
+pair_dev_Freq*NumZygosity  1                   0               .         .         .         .         .         .
+
+                  Type 3 Tests of Fixed Effects                  
+
+Effect                       Num DF    Den DF   F Value    Pr > F
+-------------------------  --------  --------  --------  --------
+pair_dev_Freq                     1      38.0      0.55    0.4617
+pair_mean_Freq                    1      38.0      1.24    0.2718
+NumZygosity                       1      38.0      0.11    0.7453
+pair_dev_Freq*NumZygosity         1      38.0      0.01    0.9319
+
+Model 4 association of alcohol score with PicSeq_AgeAdj_z_scores                 09:11 Wednesday, December 2, 2026     8
+
+The Mixed Procedure
+                Model Information                
+
+Data Set                    FILES2.TWINS_ALCOHOL7
+Dependent Variable         PicSeq_AgeAdj_z_scores
+Covariance Structure          Variance Components
+Subject Effect                             twpair
+Estimation Method                              ML
+Residual Variance Method                  Profile
+Fixed Effects SE Method               Model-Based
+Degrees of Freedom Method             Containment
+
+            Dimensions            
+
+Covariance Parameters            3
+Columns in X                     7
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  206.47074982            
+        1            1  172.55122252  0.28992645
+        2            1  153.56660204  0.27057988
+        3            1  138.97969300  0.28902411
+        4            1  127.17527853  0.31681523
+        5            1  116.96713299  0.36896071
+        6            1  106.95067794  0.27651180
+        7            3  105.18435438  0.20201328
+        8            1  103.55517414  0.19850991
+        9            1  102.13732471  0.20003377
+       10            1  100.73442093  0.20213266
+       11            1   99.33856743  0.20473453
+       12            1   97.94622991  0.20786187
+       13            1   96.55415135  0.21157200
+       14            1   95.15899127  0.21596593
+       15            1   86.99507199  0.27289830
+       16            1   78.20001958  0.09249049
+       17            2   76.80065637  0.01653367
+       18            1   76.08234697  0.00110573
+       19            1   76.03757795  0.00001328
+       20            1   76.03706855  0.00000000
+
+Convergence criteria met.
+
+
+                         Covariance Parameter Estimates                         
+
+Cov Parm   Subject   Group          Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  -------------  --------  --------------  --------  --------
+Intercept  twpair                     0.5395          0.1230      4.39    <.0001
+Residual             NumZygosity 0    0.0210          0.0066      3.17    0.0008
+Residual             NumZygosity 1    0.0208          0.0066      3.16    0.0008
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood          76.0371
+AIC (Smaller is Better)    92.0371
+AICC (Smaller is Better)   94.0652
+BIC (Smaller is Better)   105.5481
+
+                                            Solution for Fixed Effects                                            
+
+Effect                     NumZygosity  Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+-------------------------  -----------  --------  --------------  --------  --------  --------  --------  --------
+Intercept                                 0.0931          0.2742      37.0      0.34    0.7362   -0.4624    0.6486
+pair_dev_Freq                            -0.0913          0.0423      38.0     -2.16    0.0372   -0.1768   -0.0057
+pair_mean_Freq                           -0.0517          0.0753      38.0     -0.69    0.4964   -0.2043    0.1008
+NumZygosity                0              0.1266          0.2378      38.0      0.53    0.5976   -0.3548    0.6080
+NumZygosity                1                   0               .         .         .         .         .         .
+pair_dev_Freq*NumZygosity  0             -0.0084          0.0599      38.0     -0.14    0.8894   -0.1296    0.1129
+pair_dev_Freq*NumZygosity  1                   0               .         .         .         .         .         .
+
+                  Type 3 Tests of Fixed Effects                  
+
+Effect                       Num DF    Den DF   F Value    Pr > F
+-------------------------  --------  --------  --------  --------
+pair_dev_Freq                     1      38.0     10.16    0.0029
+pair_mean_Freq                    1      38.0      0.47    0.4964
+NumZygosity                       1      38.0      0.28    0.5976
+pair_dev_Freq*NumZygosity         1      38.0      0.02    0.8894
+
+Model 4 association of alcohol score with WM_Task_0bk_Acc_z_scores               09:11 Wednesday, December 2, 2026     9
+
+The Mixed Procedure
+                 Model Information                 
+
+Data Set                      FILES2.TWINS_ALCOHOL7
+Dependent Variable         WM_Task_0bk_Acc_z_scores
+Covariance Structure            Variance Components
+Subject Effect                               twpair
+Estimation Method                                ML
+Residual Variance Method                    Profile
+Fixed Effects SE Method                 Model-Based
+Degrees of Freedom Method               Containment
+
+            Dimensions            
+
+Covariance Parameters            3
+Columns in X                     7
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  198.97128418            
+        1            1  149.27375258  0.65054772
+        2            1  119.44444287  0.57839678
+        3            1   98.64716207  0.72254828
+        4            2   93.87812891  0.85362414
+        5            1   87.94151856  0.58834498
+        6            1   84.21386756  2.88909382
+        7            2   80.56029062  0.04485679
+        8            2   79.43201927  0.00348069
+        9            1   79.28622301  0.00002713
+       10            1   79.28514163  0.00000000
+
+Convergence criteria met.
+
+
+                         Covariance Parameter Estimates                         
+
+Cov Parm   Subject   Group          Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  -------------  --------  --------------  --------  --------
+Intercept  twpair                     0.1804          0.0479      3.77    <.0001
+Residual             NumZygosity 0    0.0543          0.0166      3.27    0.0005
+Residual             NumZygosity 1    0.0646          0.0212      3.05    0.0011
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood          79.2851
+AIC (Smaller is Better)    95.2851
+AICC (Smaller is Better)   97.3133
+BIC (Smaller is Better)   108.7962
+
+                                            Solution for Fixed Effects                                            
+
+Effect                     NumZygosity  Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+-------------------------  -----------  --------  --------------  --------  --------  --------  --------  --------
+Intercept                                 0.5584          0.1757      37.0      3.18    0.0030    0.2024    0.9144
+pair_dev_Freq                            -0.1807          0.0738      38.0     -2.45    0.0191   -0.3302   -0.0312
+pair_mean_Freq                           -0.0442          0.0466      38.0     -0.95    0.3493   -0.1385    0.0502
+NumZygosity                0             -0.1064          0.1590      38.0     -0.67    0.5074   -0.4283    0.2154
+NumZygosity                1                   0               .         .         .         .         .         .
+pair_dev_Freq*NumZygosity  0              0.1401          0.1003      38.0      1.40    0.1702   -0.0628    0.3431
+pair_dev_Freq*NumZygosity  1                   0               .         .         .         .         .         .
+
+                  Type 3 Tests of Fixed Effects                  
+
+Effect                       Num DF    Den DF   F Value    Pr > F
+-------------------------  --------  --------  --------  --------
+pair_dev_Freq                     1      38.0      4.87    0.0334
+pair_mean_Freq                    1      38.0      0.90    0.3493
+NumZygosity                       1      38.0      0.45    0.5074
+pair_dev_Freq*NumZygosity         1      38.0      1.95    0.1702
+
+Model 4 association of alcohol score with WM_Task_2bk_Acc_z_scores               09:11 Wednesday, December 2, 2026    10
+
+The Mixed Procedure
+                 Model Information                 
+
+Data Set                      FILES2.TWINS_ALCOHOL7
+Dependent Variable         WM_Task_2bk_Acc_z_scores
+Covariance Structure            Variance Components
+Subject Effect                               twpair
+Estimation Method                                ML
+Residual Variance Method                    Profile
+Fixed Effects SE Method                 Model-Based
+Degrees of Freedom Method               Containment
+
+            Dimensions            
+
+Covariance Parameters            3
+Columns in X                     7
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  200.07842283            
+        1            1  153.32439112  0.52925973
+        2            1  125.32617425  0.37261366
+        3            1  107.11457488  0.38838329
+        4            1   92.39458735  1.26145942
+        5            2   88.13251267  0.36739635
+        6            1   85.39966106  0.36217285
+        7            1   83.17991117  0.45012984
+        8            1   80.57487091  2.17493835
+        9            1   77.83121508  0.14171984
+       10            3   75.92327908  0.02158010
+       11            1   75.00977111  0.00091472
+       12            1   74.97440903  0.00000211
+       13            1   74.97432985  0.00000000
+
+Convergence criteria met.
+
+
+                         Covariance Parameter Estimates                         
+
+Cov Parm   Subject   Group          Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  -------------  --------  --------------  --------  --------
+Intercept  twpair                     0.2622          0.0632      4.15    <.0001
+Residual             NumZygosity 0    0.0403          0.0128      3.15    0.0008
+Residual             NumZygosity 1    0.0389          0.0122      3.18    0.0007
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood          74.9743
+AIC (Smaller is Better)    90.9743
+AICC (Smaller is Better)   93.0025
+BIC (Smaller is Better)   104.4854
+
+                                            Solution for Fixed Effects                                            
+
+Effect                     NumZygosity  Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+-------------------------  -----------  --------  --------------  --------  --------  --------  --------  --------
+Intercept                                 0.3214          0.1989      37.0      1.62    0.1145   -0.0815    0.7244
+pair_dev_Freq                            -0.0462          0.0576      38.0     -0.80    0.4281   -0.1628    0.0705
+pair_mean_Freq                            0.0004          0.0540      38.0      0.01    0.9944   -0.1088    0.1096
+NumZygosity                0             -0.0549          0.1763      38.0     -0.31    0.7572   -0.4118    0.3020
+NumZygosity                1                   0               .         .         .         .         .         .
+pair_dev_Freq*NumZygosity  0             -0.1116          0.0822      38.0     -1.36    0.1827   -0.2781    0.0549
+pair_dev_Freq*NumZygosity  1                   0               .         .         .         .         .         .
+
+                  Type 3 Tests of Fixed Effects                  
+
+Effect                       Num DF    Den DF   F Value    Pr > F
+-------------------------  --------  --------  --------  --------
+pair_dev_Freq                     1      38.0      6.15    0.0177
+pair_mean_Freq                    1      38.0      0.00    0.9944
+NumZygosity                       1      38.0      0.10    0.7572
+pair_dev_Freq*NumZygosity         1      38.0      1.84    0.1827
+
+Model 4 association of alcohol score with Latent_WM                              09:11 Wednesday, December 2, 2026    11
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable                     Latent_WM
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                             ML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            3
+Columns in X                     7
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+                 Iteration History                 
+
+Iteration  Evaluations   -2 Log Like      Criterion
+---------  -----------  ------------  -------------
+        0            1  196.98819836               
+        1            1  148.80550957     0.65260448
+        2            1  115.93693897     0.54534037
+        3            1   93.31730424     0.45466276
+        4            1   78.68616663     0.49794388
+        5            1   68.05465488     0.57457372
+        6            1   59.35811873     0.67548567
+        7            1   51.41996687     0.82011591
+        8            1   43.49225245     1.13841400
+        9            1   36.47886236     0.80480677
+       10            1   24.58582190     0.90777402
+       11            1   16.06039839     1.33544587
+       12            1    8.06434716     2.88529604
+       13            1   -0.28990420  3768.98037678
+       14            4   -3.97046326     1.28158303
+       15            1   -6.90752961     0.07854992
+       16            1   -7.19987467     0.00126333
+       17            1   -7.20447736     0.00000043
+       18            1   -7.20447890     0.00000000
+
+Convergence criteria met.
+
+
+                         Covariance Parameter Estimates                         
+
+Cov Parm   Subject   Group          Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  -------------  --------  --------------  --------  --------
+Intercept  twpair                     0.2121          0.0482      4.40    <.0001
+Residual             NumZygosity 0    0.0057          0.0018      3.16    0.0008
+Residual             NumZygosity 1    0.0078          0.0025      3.16    0.0008
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood          -7.2045
+AIC (Smaller is Better)     8.7955
+AICC (Smaller is Better)   10.8237
+BIC (Smaller is Better)    22.3066
+
+                                            Solution for Fixed Effects                                            
+
+Effect                     NumZygosity  Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+-------------------------  -----------  --------  --------------  --------  --------  --------  --------  --------
+Intercept                                -0.1273          0.1716      37.0     -0.74    0.4629   -0.4751    0.2205
+pair_dev_Freq                             0.1230          0.0258      38.0      4.76    <.0001    0.0707    0.1753
+pair_mean_Freq                           -0.0209          0.0472      38.0     -0.44    0.6599   -0.1164    0.0745
+NumZygosity                0              0.0650          0.1485      38.0      0.44    0.6638   -0.2355    0.3656
+NumZygosity                1                   0               .         .         .         .         .         .
+pair_dev_Freq*NumZygosity  0             -0.0871          0.0340      38.0     -2.56    0.0146   -0.1560   -0.0182
+pair_dev_Freq*NumZygosity  1                   0               .         .         .         .         .         .
+
+                  Type 3 Tests of Fixed Effects                  
+
+Effect                       Num DF    Den DF   F Value    Pr > F
+-------------------------  --------  --------  --------  --------
+pair_dev_Freq                     1      38.0     21.82    <.0001
+pair_mean_Freq                    1      38.0      0.20    0.6599
+NumZygosity                       1      38.0      0.19    0.6638
+pair_dev_Freq*NumZygosity         1      38.0      6.56    0.0146
+
+Model 4 association of alcohol score with Latent_WM_z_scores                     09:11 Wednesday, December 2, 2026    12
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable            Latent_WM_z_scores
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                             ML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            3
+Columns in X                     7
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  215.02882286            
+        1            1  191.22904659  0.22551157
+        2            1  174.58688222  0.23297624
+        3            1  160.47928232  0.25100793
+        4            1  148.53227348  0.27373742
+        5            1  138.08308745  0.31151764
+        6            1  127.95690144  0.44496066
+        7            3  125.63436706  0.18995299
+        8            1  123.58589376  0.17249483
+        9            1  121.93564481  0.17303017
+       10            1  120.47515764  0.17665827
+       11            1  119.01835072  0.18155156
+       12            1  117.54089438  0.18796802
+       13            1  116.03108154  0.19684634
+       14            1  114.47089193  0.21025057
+       15            1  112.82712748  0.23372054
+       16            1  111.02589909  0.28946259
+       17            1  108.83247532  0.71342422
+       18            1  104.32699485  0.01122171
+       19            1  103.71982394  0.00038985
+       20            1  103.69910225  0.00000062
+       21            1  103.69906999  0.00000000
+
+Convergence criteria met.
+
+
+                         Covariance Parameter Estimates                         
+
+Cov Parm   Subject   Group          Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  -------------  --------  --------------  --------  --------
+Intercept  twpair                     0.8482          0.1927      4.40    <.0001
+Residual             NumZygosity 0    0.0227          0.0072      3.16    0.0008
+Residual             NumZygosity 1    0.0311          0.0098      3.16    0.0008
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood         103.6991
+AIC (Smaller is Better)   119.6991
+AICC (Smaller is Better)  121.7272
+BIC (Smaller is Better)   133.2101
+
+                                            Solution for Fixed Effects                                            
+
+Effect                     NumZygosity  Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+-------------------------  -----------  --------  --------------  --------  --------  --------  --------  --------
+Intercept                                -0.2546          0.3433      37.0     -0.74    0.4629   -0.9502    0.4409
+pair_dev_Freq                             0.2460          0.0517      38.0      4.76    <.0001    0.1413    0.3506
+pair_mean_Freq                           -0.0418          0.0943      38.0     -0.44    0.6599   -0.2328    0.1491
+NumZygosity                0              0.1301          0.2969      38.0      0.44    0.6638   -0.4710    0.7312
+NumZygosity                1                   0               .         .         .         .         .         .
+pair_dev_Freq*NumZygosity  0             -0.1742          0.0680      38.0     -2.56    0.0146   -0.3119   -0.0365
+pair_dev_Freq*NumZygosity  1                   0               .         .         .         .         .         .
+
+                  Type 3 Tests of Fixed Effects                  
+
+Effect                       Num DF    Den DF   F Value    Pr > F
+-------------------------  --------  --------  --------  --------
+pair_dev_Freq                     1      38.0     21.82    <.0001
+pair_mean_Freq                    1      38.0      0.20    0.6599
+NumZygosity                       1      38.0      0.19    0.6638
+pair_dev_Freq*NumZygosity         1      38.0      6.56    0.0146

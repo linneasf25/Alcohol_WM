@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_icc_alc_wm",
+  "source_file": "Revised/Primary_Analyses/Primary_Analyses_Scripts/ICC_Alc_WM.sas",
+  "source_blob_sha": "fe4edfb4f20562b501043f29f2d229912c0cb689",
+  "source_commit": "aee8e143242797254c4445cd92259dc1db8596e5",
+  "notes": "Runs the repo's script with its analysis unchanged; the libname path is redirected to the working directory and the private twins_alcohol7 dataset is replaced by a 40-pair mock built in autoexec.sas."
+}

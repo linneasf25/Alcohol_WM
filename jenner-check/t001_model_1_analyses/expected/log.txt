@@ -1,0 +1,120 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          ods graphics off; /* skip diagnostic plot files */
+NOTE: ODS Graphics is OFF.
+4
+5          /* mock twin-pair data standing in for the private twins_alcohol7 dataset (40 pairs, 80 rows) */
+6          libname files2 ".";
+NOTE: Library FILES2 assigned path=..
+7          data files2.twins_alcohol7;
+8            length twpair 8 NumZygosity 8;
+9            do twpair = 1 to 40;
+10             NumZygosity = mod(twpair, 2);
+11             pairbase = mod(twpair*7, 11) / 2;
+12             pairwm = mod(twpair*5, 13) - 6;
+13             do member = 1 to 2;
+14               Freq = round(pairbase + (member=2)*mod(twpair*3+member, 3)*0.5 + mod(twpair+member*4, 5)/5, 0.1);
+15               pair_mean_Freq = pairbase + 0.25;
+16               pair_dev_Freq = Freq - pair_mean_Freq;
+17               Total_Drinks_7days = round(Freq*2 + mod(twpair*member, 4));
+18               days5drinks_last12 = mod(twpair*member*3, 17);
+19               daysdrunk_last12 = mod(twpair*member*5, 19);
+20               daysany_last12 = mod(twpair*member*7, 23) + 5;
+21               Latent_WM = pairwm/8 + (member=2)*0.1*mod(twpair,4) - 0.05*Freq;
+22               PicSeq_AgeAdj = 100 + pairwm*2 + mod(twpair*member,7) - Freq;
+23               IWRD = 30 + pairwm/2 + mod(twpair+member,5) - 0.3*Freq;
+24               IWRD_TOT = IWRD;
+25               ListSort_AgeAdj = 100 + pairwm + mod(twpair*member*2,9) - 0.5*Freq;
+26               WM_Task_0bk_Acc = 85 + pairwm/2 + mod(twpair*member,6) - 0.2*Freq;
+27               WM_Task_2bk_Acc = 70 + pairwm + mod(twpair*member*3,8) - 0.4*Freq;
+28               ListSort_AgeAdj_z_scores = (ListSort_AgeAdj-100)/10;
+29               IWRD_z_scores = (IWRD-30)/4;
+30               PicSeq_AgeAdj_z_scores = (PicSeq_AgeAdj-100)/10;
+31               WM_Task_0bk_Acc_z_scores = (WM_Task_0bk_Acc-85)/5;
+32               WM_Task_2bk_Acc_z_scores = (WM_Task_2bk_Acc-70)/8;
+33               Latent_WM_z_scores = Latent_WM*2;
+34               output;
+35             end;
+36           end;
+37           drop pairbase pairwm member;
+38         run;
+NOTE: DATA FILES2.TWINS_ALCOHOL7
+
+
+NOTE: The data set FILES2.TWINS_ALCOHOL7 has 80 observations and 22 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+39
+40         /* assign the folder where our SAS datasets are stored as a SAS library */
+41         libname files2 ".";
+NOTE: Library FILES2 assigned path=..
+42
+43         options nocenter;
+44
+45         ***********************************************
+46         *** Macro(function) to run mixed models for different WM or attention tests ***
+47         ***********************************************;
+48
+49         %macro run_mixedmodel_for_class(class_name);
+50         	title "Association of alcohol score with &class_name";
+51         	proc mixed data= files2.twins_alcohol7 method=ml covtest noclprint;
+52         		class twpair NumZygosity;
+53         		model &class_name = Freq / solution CL alpha = .05;
+54         		random intercept / subject=twpair type=vc;
+55         		where NumZygosity in (1,0);
+56         	run;
+57
+58         %mend run_mixedmodel_for_class;
+59
+60         ***********************************************
+61         *** Iterate through each class and run the run_logistic_for_class macro for each one ***
+62         *** variable next_class holds the class logistic needs to be run for ***
+63         ***********************************************;
+64
+65
+66         %macro loop_over_classes(class_list);
+67
+68         	%local i next_class;
+69         	%let i = 1;
+70         	%do %while (%scan(&class_list, &i) ne);
+71         		%let next_class = %scan(&class_list, &i);
+72         		%run_mixedmodel_for_class(&next_class);
+73         		%let i = %eval(&i + 1);
+74         	%end;
+75
+76         %mend loop_over_classes;
+77
+78         ***********************************************
+79         *** Define a list of classes that we need to run logistic for and loop over the list ***
+80         ***********************************************;
+81
+82         %let class_list = PicSeq_AgeAdj IWRD_TOT ListSort_AgeAdj WM_Task_0bk_Acc
+83         WM_Task_2bk_Acc ListSort_AgeAdj_z_scores IWRD_z_scores PicSeq_AgeAdj_z_scores
+84         WM_Task_0bk_Acc_z_scores WM_Task_2bk_Acc_z_scores Latent_WM Latent_WM_z_scores;
+85         %loop_over_classes(class_list = &class_list);
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+
+NOTE: PROC MIXED data=FILES2.TWINS_ALCOHOL7
+

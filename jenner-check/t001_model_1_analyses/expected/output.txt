@@ -1,0 +1,838 @@
+Association of alcohol score with PicSeq_AgeAdj                                  09:11 Wednesday, December 2, 2026     1
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable                 PicSeq_AgeAdj
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                             ML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     2
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  508.67727103            
+        1            1  454.53632587  0.03046936
+        2            1  446.25071856  0.00480148
+        3            1  445.05631352  0.00019638
+        4            1  445.01129686  0.00000043
+        5            1  445.01120043  0.00000000
+
+Convergence criteria met.
+
+
+                 Covariance Parameter Estimates                  
+
+Cov Parm   Subject   Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  --------  --------------  --------  --------
+Intercept  twpair     54.6376         12.4661      4.38    <.0001
+Residual               2.0891          0.4676      4.47    <.0001
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood         445.0112
+AIC (Smaller is Better)   453.0112
+AICC (Smaller is Better)  453.5445
+BIC (Smaller is Better)   459.7667
+
+                             Solution for Fixed Effects                              
+
+Effect     Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+---------  --------  --------------  --------  --------  --------  --------  --------
+Intercept  102.6008          1.5277      39.0     67.16    <.0001   99.5107  105.6909
+Freq        -0.8963          0.2783      39.0     -3.22    0.0026   -1.4592   -0.3334
+
+         Type 3 Tests of Fixed Effects          
+
+Effect      Num DF    Den DF   F Value    Pr > F
+--------  --------  --------  --------  --------
+Freq             1      39.0     10.37    0.0026
+
+Association of alcohol score with IWRD_TOT                                       09:11 Wednesday, December 2, 2026     2
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable                      IWRD_TOT
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                             ML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     2
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  348.81465095            
+        1            1  346.33572114  0.00027161
+        2            1  346.28758612  0.00000036
+        3            1  346.28752398  0.00000000
+
+Convergence criteria met.
+
+
+                 Covariance Parameter Estimates                  
+
+Cov Parm   Subject   Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  --------  --------------  --------  --------
+Intercept  twpair      3.9589          1.1319      3.50    0.0002
+Residual               1.9900          0.4456      4.47    <.0001
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood         346.2875
+AIC (Smaller is Better)   354.2875
+AICC (Smaller is Better)  354.8209
+BIC (Smaller is Better)   361.0430
+
+                             Solution for Fixed Effects                              
+
+Effect     Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+---------  --------  --------------  --------  --------  --------  --------  --------
+Intercept   31.7750          0.7101      39.0     44.75    <.0001   30.3387   33.2113
+Freq        -0.2391          0.1768      39.0     -1.35    0.1842   -0.5968    0.1186
+
+         Type 3 Tests of Fixed Effects          
+
+Effect      Num DF    Den DF   F Value    Pr > F
+--------  --------  --------  --------  --------
+Freq             1      39.0      1.83    0.1842
+
+Association of alcohol score with ListSort_AgeAdj                                09:11 Wednesday, December 2, 2026     3
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable               ListSort_AgeAdj
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                             ML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     2
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  421.39267909            
+        1            1  411.14934635  0.00219355
+        2            1  410.66604555  0.00003131
+        3            1  410.65954683  0.00000001
+
+Convergence criteria met.
+
+
+                 Covariance Parameter Estimates                  
+
+Cov Parm   Subject   Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  --------  --------------  --------  --------
+Intercept  twpair     12.9151          3.2870      3.93    <.0001
+Residual               3.3750          0.7547      4.47    <.0001
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood         410.6595
+AIC (Smaller is Better)   418.6595
+AICC (Smaller is Better)  419.1929
+BIC (Smaller is Better)   425.4151
+
+                             Solution for Fixed Effects                              
+
+Effect     Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+---------  --------  --------------  --------  --------  --------  --------  --------
+Intercept  104.0948          1.1174      39.0     93.16    <.0001  101.8347  106.3550
+Freq        -0.4985          0.2695      39.0     -1.85    0.0720   -1.0437    0.0466
+
+         Type 3 Tests of Fixed Effects          
+
+Effect      Num DF    Den DF   F Value    Pr > F
+--------  --------  --------  --------  --------
+Freq             1      39.0      3.42    0.0720
+
+Association of alcohol score with WM_Task_0bk_Acc                                09:11 Wednesday, December 2, 2026     4
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable               WM_Task_0bk_Acc
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                             ML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     2
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  345.76845934            
+        1            1  340.02207768  0.00117835
+        2            1  339.81179917  0.00000755
+        3            1  339.81051074  0.00000000
+
+Convergence criteria met.
+
+
+                 Covariance Parameter Estimates                  
+
+Cov Parm   Subject   Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  --------  --------------  --------  --------
+Intercept  twpair      4.4754          1.2040      3.72    0.0001
+Residual               1.5907          0.3585      4.44    <.0001
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood         339.8105
+AIC (Smaller is Better)   347.8105
+AICC (Smaller is Better)  348.3438
+BIC (Smaller is Better)   354.5660
+
+                             Solution for Fixed Effects                              
+
+Effect     Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+---------  --------  --------------  --------  --------  --------  --------  --------
+Intercept   87.8240          0.7021      39.0    125.09    <.0001   86.4039   89.2440
+Freq        -0.3682          0.1723      39.0     -2.14    0.0390   -0.7167   -0.0196
+
+         Type 3 Tests of Fixed Effects          
+
+Effect      Num DF    Den DF   F Value    Pr > F
+--------  --------  --------  --------  --------
+Freq             1      39.0      4.57    0.0390
+
+Association of alcohol score with WM_Task_2bk_Acc                                09:11 Wednesday, December 2, 2026     5
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable               WM_Task_2bk_Acc
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                             ML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     2
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  432.95260172            
+        1            1  413.81529629  0.00649489
+        2            1  412.31470613  0.00027903
+        3            1  412.25530659  0.00000073
+        4            1  412.25515663  0.00000000
+
+Convergence criteria met.
+
+
+                 Covariance Parameter Estimates                  
+
+Cov Parm   Subject   Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  --------  --------------  --------  --------
+Intercept  twpair     17.6306          4.3249      4.08    <.0001
+Residual               2.7020          0.6129      4.41    <.0001
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood         412.2552
+AIC (Smaller is Better)   420.2552
+AICC (Smaller is Better)  420.7885
+BIC (Smaller is Better)   427.0107
+
+                             Solution for Fixed Effects                              
+
+Effect     Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+---------  --------  --------------  --------  --------  --------  --------  --------
+Intercept   73.6085          1.1620      39.0     63.35    <.0001   71.2581   75.9589
+Freq        -0.5100          0.2683      39.0     -1.90    0.0648   -1.0527    0.0328
+
+         Type 3 Tests of Fixed Effects          
+
+Effect      Num DF    Den DF   F Value    Pr > F
+--------  --------  --------  --------  --------
+Freq             1      39.0      3.61    0.0648
+
+Association of alcohol score with ListSort_AgeAdj_z_scores                       09:11 Wednesday, December 2, 2026     6
+
+The Mixed Procedure
+                 Model Information                 
+
+Data Set                      FILES2.TWINS_ALCOHOL7
+Dependent Variable         ListSort_AgeAdj_z_scores
+Covariance Structure            Variance Components
+Subject Effect                               twpair
+Estimation Method                                ML
+Residual Variance Method                    Profile
+Fixed Effects SE Method                 Model-Based
+Degrees of Freedom Method               Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     2
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History               
+
+Iteration  Evaluations  -2 Log Like   Criterion
+---------  -----------  -----------  ----------
+        0            1  52.97906421            
+        1            1  42.73573145  0.02110356
+        2            1  42.25243067  0.00030436
+        3            1  42.24593195  0.00000008
+        4            1  42.24593025  0.00000000
+
+Convergence criteria met.
+
+
+                 Covariance Parameter Estimates                  
+
+Cov Parm   Subject   Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  --------  --------------  --------  --------
+Intercept  twpair      0.1292          0.0329      3.93    <.0001
+Residual               0.0337          0.0075      4.47    <.0001
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood          42.2459
+AIC (Smaller is Better)    50.2459
+AICC (Smaller is Better)   50.7793
+BIC (Smaller is Better)    57.0014
+
+                             Solution for Fixed Effects                              
+
+Effect     Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+---------  --------  --------------  --------  --------  --------  --------  --------
+Intercept    0.4095          0.1117      39.0      3.66    0.0007    0.1835    0.6355
+Freq        -0.0499          0.0270      39.0     -1.85    0.0720   -0.1044    0.0047
+
+         Type 3 Tests of Fixed Effects          
+
+Effect      Num DF    Den DF   F Value    Pr > F
+--------  --------  --------  --------  --------
+Freq             1      39.0      3.42    0.0720
+
+Association of alcohol score with IWRD_z_scores                                  09:11 Wednesday, December 2, 2026     7
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable                 IWRD_z_scores
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                             ML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     2
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  127.00755317            
+        1            1  124.52862336  0.00075541
+        2            1  124.48048834  0.00000100
+        3            1  124.48042620  0.00000000
+
+Convergence criteria met.
+
+
+                 Covariance Parameter Estimates                  
+
+Cov Parm   Subject   Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  --------  --------------  --------  --------
+Intercept  twpair      0.2474          0.0707      3.50    0.0002
+Residual               0.1244          0.0278      4.47    <.0001
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood         124.4804
+AIC (Smaller is Better)   132.4804
+AICC (Smaller is Better)  133.0138
+BIC (Smaller is Better)   139.2359
+
+                             Solution for Fixed Effects                              
+
+Effect     Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+---------  --------  --------------  --------  --------  --------  --------  --------
+Intercept    0.4438          0.1775      39.0      2.50    0.0167    0.0847    0.8028
+Freq        -0.0598          0.0442      39.0     -1.35    0.1842   -0.1492    0.0297
+
+         Type 3 Tests of Fixed Effects          
+
+Effect      Num DF    Den DF   F Value    Pr > F
+--------  --------  --------  --------  --------
+Freq             1      39.0      1.83    0.1842
+
+Association of alcohol score with PicSeq_AgeAdj_z_scores                         09:11 Wednesday, December 2, 2026     8
+
+The Mixed Procedure
+                Model Information                
+
+Data Set                    FILES2.TWINS_ALCOHOL7
+Dependent Variable         PicSeq_AgeAdj_z_scores
+Covariance Structure          Variance Components
+Subject Effect                             twpair
+Estimation Method                              ML
+Residual Variance Method                  Profile
+Fixed Effects SE Method               Model-Based
+Degrees of Freedom Method             Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     2
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  140.26365615            
+        1            1   86.12271092  0.16081046
+        2            1   77.83710365  0.02752754
+        3            1   76.64269864  0.00114039
+        4            1   76.59768198  0.00000251
+        5            1   76.59758555  0.00000000
+
+Convergence criteria met.
+
+
+                 Covariance Parameter Estimates                  
+
+Cov Parm   Subject   Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  --------  --------------  --------  --------
+Intercept  twpair      0.5464          0.1247      4.38    <.0001
+Residual               0.0209          0.0047      4.47    <.0001
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood          76.5976
+AIC (Smaller is Better)    84.5976
+AICC (Smaller is Better)   85.1309
+BIC (Smaller is Better)    91.3531
+
+                             Solution for Fixed Effects                              
+
+Effect     Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+---------  --------  --------------  --------  --------  --------  --------  --------
+Intercept    0.2601          0.1528      39.0      1.70    0.0966   -0.0489    0.5691
+Freq        -0.0896          0.0278      39.0     -3.22    0.0026   -0.1459   -0.0333
+
+         Type 3 Tests of Fixed Effects          
+
+Effect      Num DF    Den DF   F Value    Pr > F
+--------  --------  --------  --------  --------
+Freq             1      39.0     10.37    0.0026
+
+Association of alcohol score with WM_Task_0bk_Acc_z_scores                       09:11 Wednesday, December 2, 2026     9
+
+The Mixed Procedure
+                 Model Information                 
+
+Data Set                      FILES2.TWINS_ALCOHOL7
+Dependent Variable         WM_Task_0bk_Acc_z_scores
+Covariance Structure            Variance Components
+Subject Effect                               twpair
+Estimation Method                                ML
+Residual Variance Method                    Profile
+Fixed Effects SE Method                 Model-Based
+Degrees of Freedom Method               Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     2
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History               
+
+Iteration  Evaluations  -2 Log Like   Criterion
+---------  -----------  -----------  ----------
+        0            1  88.25839335            
+        1            1  82.51201170  0.00485584
+        2            1  82.30173318  0.00003116
+        3            1  82.30044475  0.00000000
+
+Convergence criteria met.
+
+
+                 Covariance Parameter Estimates                  
+
+Cov Parm   Subject   Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  --------  --------------  --------  --------
+Intercept  twpair      0.1790          0.0482      3.72    0.0001
+Residual               0.0636          0.0143      4.44    <.0001
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood          82.3004
+AIC (Smaller is Better)    90.3004
+AICC (Smaller is Better)   90.8338
+BIC (Smaller is Better)    97.0560
+
+                             Solution for Fixed Effects                              
+
+Effect     Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+---------  --------  --------------  --------  --------  --------  --------  --------
+Intercept    0.5648          0.1404      39.0      4.02    0.0003    0.2808    0.8488
+Freq        -0.0736          0.0345      39.0     -2.14    0.0390   -0.1433   -0.0039
+
+         Type 3 Tests of Fixed Effects          
+
+Effect      Num DF    Den DF   F Value    Pr > F
+--------  --------  --------  --------  --------
+Freq             1      39.0      4.57    0.0390
+
+Association of alcohol score with WM_Task_2bk_Acc_z_scores                       09:11 Wednesday, December 2, 2026    10
+
+The Mixed Procedure
+                 Model Information                 
+
+Data Set                      FILES2.TWINS_ALCOHOL7
+Dependent Variable         WM_Task_2bk_Acc_z_scores
+Covariance Structure            Variance Components
+Subject Effect                               twpair
+Estimation Method                                ML
+Residual Variance Method                    Profile
+Fixed Effects SE Method                 Model-Based
+Degrees of Freedom Method               Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     2
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  100.24195505            
+        1            1   81.10464958  0.03313847
+        2            1   79.60405946  0.00144528
+        3            1   79.54465992  0.00000376
+        4            1   79.54450996  0.00000000
+
+Convergence criteria met.
+
+
+                 Covariance Parameter Estimates                  
+
+Cov Parm   Subject   Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  --------  --------------  --------  --------
+Intercept  twpair      0.2755          0.0676      4.08    <.0001
+Residual               0.0422          0.0096      4.41    <.0001
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood          79.5445
+AIC (Smaller is Better)    87.5445
+AICC (Smaller is Better)   88.0778
+BIC (Smaller is Better)    94.3000
+
+                             Solution for Fixed Effects                              
+
+Effect     Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+---------  --------  --------------  --------  --------  --------  --------  --------
+Intercept    0.4511          0.1453      39.0      3.11    0.0035    0.1573    0.7449
+Freq        -0.0637          0.0335      39.0     -1.90    0.0648   -0.1316    0.0041
+
+         Type 3 Tests of Fixed Effects          
+
+Effect      Num DF    Den DF   F Value    Pr > F
+--------  --------  --------  --------  --------
+Freq             1      39.0      3.61    0.0648
+
+Association of alcohol score with Latent_WM                                      09:11 Wednesday, December 2, 2026    11
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable                     Latent_WM
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                             ML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     2
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History               
+
+Iteration  Evaluations  -2 Log Like   Criterion
+---------  -----------  -----------  ----------
+        0            1  67.16044799            
+        1            1  15.01706476  1.11406552
+        2            1   4.91962246  0.59749998
+        3            1   3.26282518  0.04682453
+        4            1   3.18348714  0.00017775
+        5            1   3.18320349  0.00000000
+
+Convergence criteria met.
+
+
+                 Covariance Parameter Estimates                  
+
+Cov Parm   Subject   Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  --------  --------------  --------  --------
+Intercept  twpair      0.2313          0.0532      4.35    <.0001
+Residual               0.0079          0.0018      4.43    <.0001
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood           3.1832
+AIC (Smaller is Better)    11.1832
+AICC (Smaller is Better)   11.7165
+BIC (Smaller is Better)    17.9387
+
+                             Solution for Fixed Effects                              
+
+Effect     Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+---------  --------  --------------  --------  --------  --------  --------  --------
+Intercept   -0.3358          0.0974      39.0     -3.45    0.0014   -0.5329   -0.1388
+Freq         0.0669          0.0172      39.0      3.88    0.0004    0.0320    0.1018
+
+         Type 3 Tests of Fixed Effects          
+
+Effect      Num DF    Den DF   F Value    Pr > F
+--------  --------  --------  --------  --------
+Freq             1      39.0     15.08    0.0004
+
+Association of alcohol score with Latent_WM_z_scores                             09:11 Wednesday, December 2, 2026    12
+
+The Mixed Procedure
+               Model Information                
+
+Data Set                   FILES2.TWINS_ALCOHOL7
+Dependent Variable            Latent_WM_z_scores
+Covariance Structure         Variance Components
+Subject Effect                            twpair
+Estimation Method                             ML
+Residual Variance Method                 Profile
+Fixed Effects SE Method              Model-Based
+Degrees of Freedom Method            Containment
+
+            Dimensions            
+
+Covariance Parameters            2
+Columns in X                     2
+Columns in Z per Subject         1
+Subjects                        40
+Max Obs per Subject              2
+
+         Number of Observations          
+
+Number of Observations Read            80
+Number of Observations Used            80
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  178.06399688            
+        1            1  125.92061373  0.13286145
+        2            1  115.82317096  0.02537898
+        3            1  114.16637406  0.00133822
+        4            1  114.08703603  0.00000496
+        5            1  114.08675238  0.00000000
+
+Convergence criteria met.
+
+
+                 Covariance Parameter Estimates                  
+
+Cov Parm   Subject   Estimate  Standard Error   Z Value    Pr > Z
+---------  --------  --------  --------------  --------  --------
+Intercept  twpair      0.9250          0.2126      4.35    <.0001
+Residual               0.0316          0.0071      4.43    <.0001
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Log Likelihood         114.0868
+AIC (Smaller is Better)   122.0868
+AICC (Smaller is Better)  122.6201
+BIC (Smaller is Better)   128.8423
+
+                             Solution for Fixed Effects                              
+
+Effect     Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+---------  --------  --------------  --------  --------  --------  --------  --------
+Intercept   -0.6717          0.1948      39.0     -3.45    0.0014   -1.0658   -0.2775
+Freq         0.1338          0.0345      39.0      3.88    0.0004    0.0641    0.2035
+
+         Type 3 Tests of Fixed Effects          
+
+Effect      Num DF    Den DF   F Value    Pr > F
+--------  --------  --------  --------  --------
+Freq             1      39.0     15.08    0.0004
